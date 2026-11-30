@@ -6,44 +6,15 @@
   "description": "Configure Luau language support for a Mantle workspace.",
   "icon": "images/mantle-icon.png",
   "homepage": "https://github.com/mantleplatform/mantle-vscode#readme",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/mantleplatform/mantle-vscode.git"
-  },
-  "bugs": {
-    "url": "https://github.com/mantleplatform/mantle-vscode/issues"
-  },
-  "engines": {
-    "vscode": "^1.96.0"
-  },
-  "categories": [
-    "Programming Languages"
-  ],
+  "repository": { "type": "git", "url": "https://github.com/mantleplatform/mantle-vscode.git" },
+  "bugs": { "url": "https://github.com/mantleplatform/mantle-vscode/issues" },
+  "engines": { "vscode": "^1.96.0" },
+  "categories": ["Programming Languages"],
   "main": "./out/extension.js",
-  "activationEvents": [
-    "onCommand:mantle.setupWorkspace"
-  ],
-  "extensionDependencies": [
-    "JohnnyMorganz.luau-lsp"
-  ],
-  "contributes": {
-    "commands": [
-      {
-        "command": "mantle.setupWorkspace",
-        "title": "Mantle: Set Up Workspace"
-      }
-    ]
-  },
-  "scripts": {
-    "compile": "tsc -p ./",
-    "vscode:prepublish": "npm run compile"
-  },
-  "dependencies": {
-    "jsonc-parser": "^3.3.1"
-  },
-  "devDependencies": {
-    "@types/node": "^22.0.0",
-    "@types/vscode": "^1.96.0",
-    "typescript": "^5.7.0"
-  }
+  "activationEvents": ["onCommand:mantle.setupWorkspace"],
+  "extensionDependencies": ["JohnnyMorganz.luau-lsp"],
+  "contributes": { "commands": [{ "command": "mantle.setupWorkspace", "title": "Mantle: Set Up Workspace" }] },
+  "scripts": { "compile": "tsc -p ./", "vscode:prepublish": "npm run compile" },
+  "dependencies": { "jsonc-parser": "^3.3.1" },
+  "devDependencies": { "@types/node": "^22.0.0", "@types/vscode": "^1.96.0", "typescript": "^5.7.0" }
 }
